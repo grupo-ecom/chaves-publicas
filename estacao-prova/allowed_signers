@@ -1,1 +1,3 @@
 estacao-build namespaces="estacao-prova" ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIPHktyTtuOrhcu89XEdrCLKRATW08cIz3p9nbaQqk3Z7
+# estação 2: VM 420 estacao-build-2 no pve3 (tynk-infra TYN-6056), no ar desde 14/12/2026
+estacao-build namespaces="estacao-prova" ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIL1puE+2X8+uYmjidA+xVdry1HusLb+ccEfj6350/WHv
